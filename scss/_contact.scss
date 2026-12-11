@@ -1,0 +1,27 @@
+// =========================================================
+// CONTACT
+// =========================================================
+.contact-inner{ text-align:center; }
+.contact-sub{ color:$text-dim; margin-bottom:48px; }
+.contact-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(140px,1fr)); gap:20px; }
+
+.contact-item{
+  background:$surface; border:1px solid $border; border-radius:$radius;
+  padding:28px 16px; display:flex; flex-direction:column; align-items:center; gap:8px;
+  transition:transform .2s ease, border-color .2s ease;
+
+  &:hover{ transform:translateY(-4px); border-color:$amber; }
+}
+.contact-icon{ font-size:1.5rem; }
+.contact-label{
+  font-family:$font-mono; font-size:.72rem; color:$text-dim;
+  text-transform:uppercase; letter-spacing:.05em;
+}
+.contact-value{ font-size:.92rem; }
+
+// =========================================================
+// FOOTER
+// =========================================================
+.footer{
+  text-align:center; padding:32px; color:$text-dim; font-size:.82rem; border-top:1px solid $border;
+}

@@ -1,0 +1,34 @@
+// =========================================================
+// NAV
+// =========================================================
+.nav{
+  position:sticky; top:0; z-index:100;
+  background:rgba(14,20,32,.75);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid $border;
+
+  &-inner{
+    max-width:$max; margin:0 auto; padding:18px 24px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  &-logo{
+    font-family:$font-display; font-weight:700; font-size:1.15rem; letter-spacing:.02em;
+    span{ color:$amber; }
+  }
+  &-links{
+    display:flex; gap:32px;
+    a{
+      font-size:.92rem; color:$text-dim; font-weight:500; position:relative; padding-bottom:4px;
+      transition:color .2s;
+      &:hover, &.active{ color:$text; }
+      &.active::after{
+        content:''; position:absolute; left:0; right:0; bottom:-2px; height:2px;
+        background:linear-gradient(90deg,$amber,$teal);
+      }
+    }
+  }
+  &-toggle{
+    display:none; background:none; border:0; flex-direction:column; gap:5px; cursor:pointer;
+    span{ width:22px; height:2px; background:$text; }
+  }
+}

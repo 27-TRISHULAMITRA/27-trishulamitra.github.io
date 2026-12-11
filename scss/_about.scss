@@ -1,0 +1,35 @@
+// =========================================================
+// ABOUT / SKILLS
+// =========================================================
+.about-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:56px; }
+
+.skill{
+  margin-bottom:22px;
+
+  &-head{
+    display:flex; justify-content:space-between; font-size:.92rem; margin-bottom:8px; color:$text-dim;
+    span:first-child{ color:$text; font-weight:500; }
+  }
+  &-track{ height:6px; border-radius:99px; background:$surface; overflow:hidden; }
+  &-fill{
+    height:100%; width:0%; border-radius:99px;
+    background:linear-gradient(90deg,$amber,$teal);
+    transition:width 1.1s cubic-bezier(.22,.9,.3,1);
+    &.in-view{ width:var(--pct); }
+  }
+}
+
+.facts{
+  display:flex; flex-direction:column; gap:18px;
+
+  .fact{
+    display:grid; grid-template-columns:130px 1fr; gap:12px;
+    border-bottom:1px dashed $border; padding-bottom:14px;
+
+    dt{
+      font-family:$font-mono; font-size:.78rem; color:$text-dim;
+      text-transform:uppercase; letter-spacing:.05em;
+    }
+    dd{ font-size:.95rem; }
+  }
+}

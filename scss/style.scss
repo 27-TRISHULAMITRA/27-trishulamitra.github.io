@@ -1,0 +1,15 @@
+// =========================================================
+// MASTER STYLESHEET
+// Prepros watches this file and compiles it to ../css/style.css
+// Edit the partials below — never edit css/style.css by hand,
+// it gets overwritten every time you save.
+// =========================================================
+@import 'variables';
+@import 'base';
+@import 'nav';
+@import 'hero';
+@import 'about';
+@import 'resume';
+@import 'projects';
+@import 'contact';
+@import 'responsive';

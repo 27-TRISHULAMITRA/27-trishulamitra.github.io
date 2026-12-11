@@ -1,0 +1,27 @@
+// =========================================================
+// RESUME / TIMELINE
+// =========================================================
+.timeline{
+  position:relative; padding-left:28px;
+
+  &::before{
+    content:''; position:absolute; left:6px; top:6px; bottom:6px; width:1px;
+    background:linear-gradient($amber,$teal);
+  }
+
+  &-item{
+    position:relative; margin-bottom:44px;
+
+    &::before{
+      content:''; position:absolute; left:-28px; top:4px; width:10px; height:10px; border-radius:50%;
+      background:$bg; border:2px solid $amber;
+    }
+    h3{ font-family:$font-display; font-size:1.2rem; margin:6px 0 2px; }
+  }
+
+  &-year{ color:$teal; font-size:.82rem; }
+  &-org{ color:$text-dim; font-size:.9rem; }
+  &-note{ color:$text-dim; font-size:.88rem; margin-top:4px; }
+}
+
+.resume-cta{ margin-top:20px; }
